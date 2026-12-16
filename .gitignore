@@ -1,0 +1,14 @@
+/data/
+/results/
+/tree.json
+/DeepPCB.zip
+*.docx
+*.pdf
+*.tmp
+~$*
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+node_modules/
